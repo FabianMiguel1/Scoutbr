@@ -1,16 +1,34 @@
-# React + Vite
+# ScoutBR ⚽
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Uma aplicação web responsiva voltada para o universo do futebol, desenvolvida para fornecer uma experiência dinâmica e otimizada aos usuários.
 
-Currently, two official plugins are available:
+## 🚀 Tecnologias Utilizadas
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+O projeto foi construído utilizando as seguintes tecnologias e ferramentas modernas do ecossistema de desenvolvimento web:
 
-## React Compiler
+- **React**: Biblioteca JavaScript focada na criação de interfaces de usuário baseadas em componentes.
+- **Vite**: Ferramenta de build ultra-rápida para o desenvolvimento frontend moderno.
+- **JavaScript (ES6+)**: Utilizado para manipulação de estados, propriedades e lógica dinâmica da aplicação.
+- **HTML5 & CSS3**: Estruturação de layout limpo e estilização responsiva.
+- **ESLint**: Padronização de código e garantia de boas práticas de desenvolvimento (Clean Code).
+- **Git & GitHub**: Ferramentas cruciais para o controle de versão e documentação do projeto.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Como Executar o Projeto Localmente
 
-## Expanding the ESLint configuration
+Para clonar e executar esta aplicação em sua máquina, você precisará do [Git](https://git-scm.com) e do [Node.js](https://nodejs.org/) instalados.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+No seu terminal, siga os comandos abaixo:
+
+```bash
+# 1. Clone este repositório
+$ git clone [https://github.com/FabianMiguel1/Scoutbr.git](https://github.com/FabianMiguel1/Scoutbr.git)
+
+# 2. Acesse a pasta do projeto
+$ cd Scoutbr
+
+# 3. Instale as dependências necessárias
+$ npm install
+
+# 4. Inicie o servidor de desenvolvimento
+$ npm run dev
+Desenvolvido por Fabian Xavier Miguel.
